@@ -1,0 +1,401 @@
+/* ===== EARLY 2000s AUTHENTICITY LAYER ===== */
+
+/* ----- Typography: The Real Fonts ----- */
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap');
+
+.font-comic { font-family: 'Comic Neue', 'Comic Sans MS', 'Chalkboard SE', cursive; }
+.font-tahoma { font-family: 'Tahoma', 'Segoe UI', 'Verdana', sans-serif; }
+.font-system { font-family: 'MS Sans Serif', 'Tahoma', 'Verdana', sans-serif; }
+
+/* ----- Tiled Backgrounds ----- */
+.tiled-hearts {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20'%3E%3Ctext x='3' y='15' font-size='12' opacity='0.08'%3E♥%3C/text%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+.tiled-stars {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ctext x='4' y='16' font-size='10' opacity='0.06'%3E✦%3C/text%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+.tiled-checkers {
+  background-image:
+    linear-gradient(45deg, rgba(255,255,255,0.03) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255,255,255,0.03) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(255,255,255,0.03) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(255,255,255,0.03) 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+}
+
+/* ----- XP Taskbar ----- */
+.xp-taskbar {
+  background: linear-gradient(to bottom, #245edb 0%, #3f8cf3 9%, #245edb 18%, #245edb 92%, #333 100%);
+  border-top: 1px solid #1a3a9b;
+}
+
+.xp-start-button {
+  background: linear-gradient(to bottom, #388e3c 0%, #4caf50 10%, #388e3c 25%, #1b5e20 100%);
+  border: 1px solid #144d18;
+  box-shadow: inset 0 1px 1px rgba(255,255,255,0.4), 1px 1px 2px rgba(0,0,0,0.3);
+  font-family: 'Tahoma', 'Segoe UI', sans-serif;
+  font-style: italic;
+  font-weight: bold;
+  text-shadow: 1px 1px 1px rgba(0,0,0,0.4);
+}
+.xp-start-button:hover { filter: brightness(1.1); }
+
+/* ----- XP Window / Browser Chrome ----- */
+.xp-window {
+  background: #ece9d8;
+  border: 3px solid #0054e3;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.35);
+  overflow: hidden;
+}
+
+.xp-title-bar {
+  background: linear-gradient(to bottom, #0a78e9 0%, #2e97f5 45%, #0a6ad4 46%, #0553b1 100%);
+  color: white;
+  font-family: 'Tahoma', sans-serif;
+  font-weight: bold;
+  font-size: 12px;
+  text-shadow: 1px 1px 1px rgba(0,0,0,0.5);
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.xp-title-buttons {
+  display: flex;
+  gap: 2px;
+}
+
+.xp-title-btn {
+  width: 21px;
+  height: 21px;
+  border-radius: 3px;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-family: 'Marlett', 'Tahoma', sans-serif;
+}
+
+.xp-title-btn-min {
+  background: linear-gradient(to bottom, #3d8cef, #2465cf);
+  border: 1px solid #1a3fa0;
+  color: white;
+}
+.xp-title-btn-max {
+  background: linear-gradient(to bottom, #3d8cef, #2465cf);
+  border: 1px solid #1a3fa0;
+  color: white;
+}
+.xp-title-btn-close {
+  background: linear-gradient(to bottom, #e87161, #c7453b);
+  border: 1px solid #8c2018;
+  color: white;
+}
+
+/* URL Bar */
+.xp-url-bar {
+  background: #f1efe2;
+  border-bottom: 1px solid #a0a0a0;
+  padding: 3px 6px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: 'Tahoma', sans-serif;
+  font-size: 11px;
+}
+
+.xp-url-input {
+  flex: 1;
+  background: white;
+  border: 1px solid #7f9db9;
+  border-radius: 0;
+  padding: 2px 4px;
+  font-size: 11px;
+  font-family: 'Tahoma', sans-serif;
+  color: #333;
+}
+
+.xp-nav-btn {
+  width: 22px;
+  height: 22px;
+  background: linear-gradient(to bottom, #fafafa, #dfdfdf);
+  border: 1px solid #a0a0a0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  cursor: pointer;
+}
+.xp-nav-btn:active {
+  background: linear-gradient(to bottom, #dfdfdf, #fafafa);
+}
+
+/* Status Bar */
+.xp-status-bar {
+  background: #ece9d8;
+  border-top: 1px solid #a0a0a0;
+  padding: 2px 8px;
+  font-family: 'Tahoma', sans-serif;
+  font-size: 11px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Classic 3D buttons */
+.xp-button-classic {
+  background: #f0f0f0;
+  border-top: 2px solid #fff;
+  border-left: 2px solid #fff;
+  border-bottom: 2px solid #808080;
+  border-right: 2px solid #808080;
+  padding: 3px 12px;
+  font-family: 'Tahoma', sans-serif;
+  font-size: 11px;
+  cursor: pointer;
+  color: #000;
+}
+.xp-button-classic:active {
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-bottom: 2px solid #fff;
+  border-right: 2px solid #fff;
+}
+
+/* ----- Dialog Boxes ----- */
+.xp-dialog {
+  background: #ece9d8;
+  border: 3px solid #0054e3;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 4px 4px 12px rgba(0,0,0,0.45);
+  max-width: 320px;
+  overflow: hidden;
+}
+
+.xp-dialog-body {
+  padding: 16px 20px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  font-family: 'Tahoma', sans-serif;
+  font-size: 12px;
+  color: #000;
+  line-height: 1.5;
+}
+
+.xp-dialog-icon {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  font-size: 28px;
+}
+
+.xp-dialog-actions {
+  padding: 8px 20px 14px;
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+/* ----- 88x31 Web Buttons ----- */
+.web-button {
+  width: 88px;
+  height: 31px;
+  image-rendering: pixelated;
+  border: 1px solid #000;
+}
+
+/* ----- Blinkies ----- */
+@keyframes blinkie-move {
+  0% { background-position: 0 0; }
+  100% { background-position: 100% 0; }
+}
+
+.blinkie {
+  width: 150px;
+  height: 20px;
+  background: linear-gradient(90deg, #ff00ff, #00ffff, #ff00ff);
+  background-size: 200% 100%;
+  animation: blinkie-move 2s linear infinite;
+  border: 1px solid rgba(255,255,255,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-family: 'Press Start 2P', cursive;
+  color: white;
+  text-transform: uppercase;
+  overflow: hidden;
+}
+
+.blinkie-text {
+  white-space: nowrap;
+  text-shadow: 1px 1px 0 #000;
+}
+
+/* ----- Visitor Counter ----- */
+.visitor-counter {
+  background: #000;
+  color: #00ff00;
+  font-family: 'Courier New', Courier, monospace;
+  padding: 4px 8px;
+  border: 2px solid #444;
+  font-weight: bold;
+  letter-spacing: 2px;
+  box-shadow: inset 0 0 5px rgba(0,255,0,0.5);
+}
+
+/* ----- Rainbow Text ----- */
+@keyframes rainbow-cycle {
+  0% { color: #ff0000; }
+  16% { color: #ff8800; }
+  33% { color: #ffff00; }
+  50% { color: #00ff00; }
+  66% { color: #0088ff; }
+  83% { color: #8800ff; }
+  100% { color: #ff0000; }
+}
+
+.rainbow-char {
+  animation: rainbow-cycle 3s linear infinite;
+  display: inline-block;
+  font-weight: bold;
+}
+
+/* ----- Under Construction ----- */
+@keyframes construction-stripe {
+  0% { background-position: 0 0; }
+  100% { background-position: 40px 0; }
+}
+
+.under-construction {
+  background: repeating-linear-gradient(
+    -45deg,
+    #f5c518,
+    #f5c518 10px,
+    #1a1a1a 10px,
+    #1a1a1a 20px
+  );
+  background-size: 40px 40px;
+  animation: construction-stripe 1.5s linear infinite;
+  padding: 6px 16px;
+  text-align: center;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 10px;
+  color: #fff;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+  border: 2px solid #f5c518;
+}
+
+/* ----- Guestbook ----- */
+.guestbook-entry {
+  background: rgba(255,255,255,0.06);
+  border: 1px dashed rgba(255,255,255,0.2);
+  border-radius: 4px;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+  font-size: 13px;
+}
+
+.guestbook-input {
+  background: rgba(255,255,255,0.08);
+  border: 2px inset #808080;
+  padding: 6px 8px;
+  font-family: 'Tahoma', sans-serif;
+  font-size: 12px;
+  color: white;
+  width: 100%;
+  resize: vertical;
+}
+
+/* ----- Context Menu ----- */
+.xp-context-menu {
+  background: #f5f5f5;
+  border: 2px solid;
+  border-color: #fff #808080 #808080 #fff;
+  box-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  padding: 2px;
+  min-width: 180px;
+  z-index: 9999;
+  font-family: 'Tahoma', sans-serif;
+  font-size: 12px;
+  color: #000;
+}
+
+.xp-context-item {
+  padding: 4px 24px 4px 28px;
+  cursor: pointer;
+  position: relative;
+}
+
+.xp-context-item:hover {
+  background: #0a246a;
+  color: white;
+}
+
+.xp-context-separator {
+  height: 1px;
+  background: #808080;
+  margin: 3px 2px;
+}
+
+/* ----- AIM Status Box ----- */
+.aim-status {
+  background: #fff;
+  border: 2px inset #808080;
+  padding: 6px 8px;
+  font-family: 'Tahoma', sans-serif;
+  font-size: 11px;
+  color: #333;
+  position: relative;
+}
+
+.aim-status::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ffcc00;
+  box-shadow: 0 0 3px #ffcc00;
+}
+
+/* ----- Loading Bar ----- */
+@keyframes loading-bar {
+  0% { width: 0%; }
+  100% { width: 100%; }
+}
+
+.xp-loading-bar {
+  height: 16px;
+  background: #ece9d8;
+  border: 1px solid #808080;
+  padding: 2px;
+  border-radius: 0;
+}
+
+.xp-loading-fill {
+  height: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    #06b025 0px,
+    #06b025 8px,
+    #1ad63c 8px,
+    #1ad63c 10px
+  );
+  animation: loading-bar 4s ease-out forwards;
+  border-radius: 0;
+}

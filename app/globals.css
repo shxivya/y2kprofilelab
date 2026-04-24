@@ -1,0 +1,94 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Dancing+Script:wght@500;700&family=Caveat:wght@500;700&family=Jura:wght@400;600;700&family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap');
+@import '../styles/animations.css';
+@import '../styles/xp-ui.css';
+
+@font-face {
+  font-family: 'Hevilla';
+  src: url('/fonts/Hevilla.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'basis33';
+  src: url('/fonts/basis33.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 330 100% 98%;
+    --foreground: 280 40% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 280 40% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 280 40% 12%;
+    --primary: 320 90% 62%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 280 60% 92%;
+    --secondary-foreground: 280 40% 12%;
+    --muted: 280 40% 95%;
+    --muted-foreground: 280 20% 45%;
+    --accent: 200 100% 85%;
+    --accent-foreground: 280 40% 12%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 280 40% 88%;
+    --input: 280 40% 92%;
+    --ring: 320 90% 62%;
+    --radius: 0.75rem;
+  }
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'basis33', 'Inter', system-ui, sans-serif;
+  font-size: 20px; /* pixel fonts need to be larger to be readable */
+  background-color: #0a0515;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='120'%3E%3Crect width='80' height='120' fill='%230a0515'/%3E%3Cpolygon points='40,0 80,60 40,120 0,60' fill='%23d1138a' opacity='0.8'/%3E%3Cpath d='M0,0 L80,120 M80,0 L0,120' stroke='%23ffb8f2' stroke-width='2' stroke-dasharray='4,4' opacity='0.6'/%3E%3C/svg%3E");
+  background-size: 80px 120px;
+  background-attachment: fixed;
+  color: #f5e8ff;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ff8cf5, #8cf0ff);
+  border-radius: 10px;
+}
+
+/* Range slider */
+input[type="range"] {
+  accent-color: #ff5ed8;
+}
+
+.checker-bg {
+  background-image: linear-gradient(45deg, rgba(255, 255, 255, 0.04) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255, 255, 255, 0.04) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0.04) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.04) 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+}

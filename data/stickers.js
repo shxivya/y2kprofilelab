@@ -1,0 +1,22 @@
+export const stickers = [
+  { id: 's1', emoji: '🌸' },
+  { id: 's2', emoji: '✨' },
+  { id: 's3', emoji: '💌' },
+  { id: 's4', emoji: '🦋' },
+  { id: 's5', emoji: '💿' },
+  { id: 's6', emoji: '🍒' },
+  { id: 's7', emoji: '🌙' },
+  { id: 's8', emoji: '⭐' },
+  { id: 's9', emoji: '🎀' },
+  { id: 's10', emoji: '🫧' },
+  { id: 's11', emoji: '💖' },
+  { id: 's12', emoji: '🪩' },
+  { id: 's13', emoji: '👼' },
+  { id: 's14', emoji: '🕊️' },
+  { id: 's15', emoji: '🧸' },
+  { id: 's16', emoji: '🍥' },
+  { id: 's17', emoji: '🩰' },
+  { id: 's18', emoji: '💎' },
+  { id: 's19', emoji: '🔮' },
+  { id: 's20', emoji: '🌷' }
+];
